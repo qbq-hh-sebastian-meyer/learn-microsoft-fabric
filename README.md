@@ -35,3 +35,7 @@ Microsoft Fabric is an end-to-end analytics platform. The beginner learning path
 ## Suggested order
 
 Start with the beginner path, then choose a specialization after you know whether you want to focus on building solutions, managing the platform, or preparing for certification.
+
+## Extra reading
+
+- [Why Microsoft Fabric matters for enterprise integration and AI adoption](enterprise-integration-and-ai.md)
